@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0;overflow:hidden;background:#000;display:flex;justify-content:center;align-items:center;height:100vh;">
+<canvas id="c" style="border:5px solid #4caf50;border-radius:10px;"></canvas>
+<script>
+let a=c.getContext("2d"),w=400,h=400,x=100,y=100,r=20,s=0;
+c.width=w;c.height=h;
+function draw(){a.clearRect(0,0,w,h);
+  // Зураас – тоглоомын хүрээний дотор улаан дугуй
+  a.fillStyle="red";
+  a.beginPath();a.arc(x,y,r,0,7);a.fill();
+  a.fillStyle="white";a.fillText("Оноо: "+s,10,20);
+}
+addEventListener("click",e=>{
+  let rect=c.getBoundingClientRect();
+  let cx=e.clientX-rect.left;
+  let cy=e.clientY-rect.top;
+  let dx=cx-x,dy=cy-y;
+  if(dx*dx+dy*dy<r*r){
+    s++;
+    x=Math.random()*(w-40)+20;
+    y=Math.random()*(h-40)+20;
+  }
+  draw();
+});
+draw();
+</script>
+</body>
+</html>

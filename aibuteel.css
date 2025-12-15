@@ -1,0 +1,132 @@
+/* ===== GLOBAL STYLE ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0a0a0f;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #ff004c, #7a00ff);
+    padding: 25px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px black;
+}
+
+/* NAVIGATION MENU */
+nav {
+    background: #111;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #ff0066;
+    margin: 0 20px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff66ff;
+    text-shadow: 0 0 10px #ff0099;
+}
+
+/* HERO IMAGE */
+.hero {
+    background: url("https://tse1.mm.bing.net/th/id/OIP.l4DQ-doX87zne3puBE-AjQHaHV?rs=1&pid=ImgDetMain&o=7&rm=3") no-repeat center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 0 20px black;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #fff;
+    background: rgba(0,0,0,0.45);
+    padding: 20px 40px;
+    border-radius: 10px;
+    letter-spacing: 3px;
+    border: 2px solid #ff0066;
+}
+
+/* CONTENT SECTION */
+.container {
+    padding: 50px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.title {
+    font-size: 32px;
+    color: #ff0066;
+    margin-bottom: 15px;
+    text-shadow: 0 0 7px #ff0099;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+/* FEATURES GRID */
+.features {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1a1a25;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #ff0066;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #ff66ff;
+    box-shadow: 0 0 10px #ff0099;
+}
+
+.card h3 {
+    color: #ff0099;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    margin-top: 40px;
+    color: #888;
+    transition: 0.3s;
+}
+
+footer:hover {
+    color: #ff66ff;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 35px;
+        padding: 15px 20px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}
